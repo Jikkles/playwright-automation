@@ -33,10 +33,10 @@
   "homepage": "https://github.com/Jikkles/playwright-automation#readme",
   "devDependencies": {
     "@axe-core/playwright": "^4.11.3",
-    "@playwright/test": "^1.60.0",
+    "@playwright/test": "^1.61.0",
     "@types/node": "^25.7.0",
-    "allure-commandline": "^2.40.0",
-    "allure-playwright": "^3.8.0",
+    "allure-commandline": "^2.42.1",
+    "allure-playwright": "^3.10.0",
     "eslint": "^10.3.0",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-playwright": "^2.10.2",
